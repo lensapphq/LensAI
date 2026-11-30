@@ -1,0 +1,194 @@
+LENS: TERMS AND CONDITIONS
+Last updated: November 27, 2026
+Questions? lenssupportls@gmail.com
+
+Please read everything below before signing up. By signing up you agree to all of it. If you don't agree, please don't sign up.
+
+1. PLANS AND PRICES (PER MONTH)
+BASIC - $5
+- 200 requests per day
+- 20,000 tokens per day
+- 4,000 requests per month
+- 400,000 tokens per month
+- Up to 5,000 characters per message
+
+PLUS - $8
+- 600 requests per day
+- 60,000 tokens per day
+- 8,000 requests per month
+- 1,200,000 tokens per month
+- Up to 15,000 characters per message
+
+PREMIUM - $12
+- 2,000 requests per day
+- 200,000 tokens per day
+- 20,000 requests per month
+- 4,000,000 tokens per month
+- Up to 30,000 characters per message
+
+HOW LIMITS WORK
+- Daily limits reset at midnight UTC. Monthly limits reset on the 1st of each month (UTC).
+- When you reach a limit you are blocked with a message that says what you reached and when it resets.
+- Unused amounts don't carry over.
+- Your paid month starts the first time you use the AI after your account is turned on, and lasts 30 days. Daily and monthly limits above still reset on their own schedule (see above).
+- Some accounts get free trial tokens. A trial lasts until the tokens are used up, and we can change or end it at any time.
+- We may limit how fast requests can be sent, and we may pause the service for maintenance (you will see a message).
+- Plans, prices and limits can change. We will tell you at least 7 days before a price change, by message to the contact you gave. We may also show you a message when you sign in.
+
+2. MODELS
+This is the list of models that is on right now. It is kept up to date automatically when models are added, removed or replaced.
+
+PREMIUM ONLY
+- GPT-5.4 - Very strong reasoning for hard problems. Detailed answers. High token usage.
+- GPT-5.6 Terra - Smart and thorough. A little stronger than Terra on tricky questions, a little heavier on tokens. High token usage.
+- GPT-6.1 Sol - Very strong. Best for hard problems and long, careful explanations. High token usage.
+- GPT-6.2 Sol - Our newest and strongest. Best for hard problems, careful reasoning and long explanations. High token usage.
+- GPT-5 - Strong reasoning for hard problems and detailed answers. High token usage.
+- GPT-5.4 Mini - Strong reasoning at a faster pace. Medium token usage.
+- GPT-5 Mini - Good reasoning that stays fast. Medium token usage.
+- GPT-5.4 Nano - Quick answers with some reasoning. Low token usage.
+
+BASIC AND PLUS ONLY
+- GPT-4.1 Nano - The quickest and lightest of all. Short, direct answers. Best for simple questions and definitions. Check anything important. Low token usage.
+
+PLUS AND PREMIUM ONLY
+- GPT-4o - Natural, clear explanations for almost anything. High token usage.
+- GPT-4.1 - Clear, accurate answers and very good with long text. High token usage.
+- GPT-6.1 Terra - Smart, quick and to the point. The best all-round pick for homework, writing and detailed questions. Medium token usage.
+- GPT-5 Nano - Very fast. Best for short, simple questions. Low token usage.
+
+ALL PLANS
+- GPT-4.1 Mini - Fast and dependable for everyday questions. Low token usage.
+- GPT-4o Mini - Quick answers for everyday questions. Low token usage.
+- GPT-6 Luna - Fast and light, and still smart. Great for everyday questions. Can slip on tricky multi-step problems. Low token usage.
+
+CHOOSING YOUR MODEL
+- When you sign up you choose a plan, and then a model from the list that plan offers. The models you can pick depend on the plan you choose.
+- The model you chose is the one your account uses, and it is shown when you sign in.
+- To change your model later, contact us at lenssupportls@gmail.com
+
+WHEN A MODEL IS SHUT DOWN OR CHANGED
+- The companies that make the AI models retire older models from time to time. We expect several of the older models above to be retired in the coming months.
+- When a model is retired, switched off or replaced, we move your account to a replacement model automatically, usually one of the same or better quality. You do not need to do anything. The replacement is shown when you sign in.
+- Your plan, price and limits do not change when your model changes.
+- Models can be added, changed, replaced or switched off at any time, and which models each plan can choose from can change. We do not promise that any one model will always be available.
+- Different models use up your limits at different speeds.
+
+3. WHAT THE SERVICE IS
+Lens is an AI helper you use through a bookmark on web pages. You highlight text or type a question and get an answer. You can also ask a follow-up.
+
+- It can try to read pictures in the area you highlight. This does not always work, and pictures can use a lot of your tokens.
+- It has a quiet look (Incognito Mode) that makes the bookmark smaller and less noticeable. It only changes how the bookmark looks. It does not make your use invisible or private, and we do not promise that no one will notice it. You are still responsible for following your school's or workplace's rules.
+- It is meant for personal use, to get answers and help with your own work.
+- Answers can be wrong or incomplete. Check anything important. We don't promise answers are correct.
+- You are responsible for how you use the answers, including following your own school's or workplace's rules. We aren't responsible for consequences from how you use it.
+- The service can be slow, change, or go offline at any time.
+- The bookmark can update itself. Each time you use it, it may load the newest version from our service, and we can change how it looks and works.
+- When you sign in we may show you a message, such as news, a note about your account, or a reminder that a newer version is available.
+- You must be 13 or older. If you are under 18, you need a parent or guardian's permission to sign up and pay.
+
+SPOTLIGHT MODE
+Spotlight is an optional mode that you switch on yourself with the /spotlight command or the Ctrl+Shift+Alt+H shortcut.
+
+- Spotlight puts the answer first. Instead of an explanation, it shows only the answer, drawn on top of the web page: it highlights the option it thinks is correct, or shows a small tag above a box saying exactly what to type or choose. A small panel under it shows how many tokens that answer used, and a "?" opens the normal answer card so you can ask how or why, and keep asking.
+- Lens only shows this. It never clicks, types, selects or fills in anything for you. You do that yourself.
+- Spotlight is part of the Premium plan. We can also switch it on or off for a single account, and we can change which plans have it at any time.
+- Spotlight answers are produced by the same AI models and can be wrong, and the AI can guess wrongly which option or box on a page you mean. A highlighted answer is not a promise that it is correct. Check the page and the answer yourself.
+- You are responsible for how you use Spotlight, including following your own school's or workplace's rules.
+
+
+4. YOUR ACCOUNT
+SIGNING UP
+- You can ask for an account from the sign-up form in the bookmark. You choose a username and a password, give your email address, and pick a plan and an AI model.
+- A sign-up is a request. We may accept it, decline it, or ask you to pay first. An account is only created, and access only turned on, when we say so.
+- We email you your account info and how to pay. We do not send or store your password in plain text: your sign-in uses the password you chose.
+- You must give a real email address that you can read. Usernames and email addresses can only be used by one account.
+- If you say you have already paid, access still stays off until we confirm the payment.
+
+YOU MAY NOT
+- Share your username, password or sign-in with anyone, or let anyone else use your account.
+- Sell, rent, trade or give away access to your account or to the service.
+- Use someone else's account.
+- Create extra accounts to get around limits, a block or a shutdown.
+
+One account is for one person. Sharing is the most common reason accounts are shut down. Keep your password private.
+
+GOOD TO KNOW
+- Your sign-in is saved in your browser so you don't have to type it again. Anyone who uses your browser can use your account, so sign out on any computer that isn't yours.
+- Signing out signs you out everywhere.
+- If your account is unpaid, timed out or blocked, the bookmark will only let you sign out and will show you why.
+
+5. THE CODE
+The bookmark and the service behind it are our private property.
+
+YOU MAY NOT
+- Change, edit, rewrite, patch or tamper with the code in any way.
+- Copy the code, share it, post it, sell it or leak it anywhere, including chats, forms, websites and social media.
+- Take it apart, decode, un-scramble, or try to find out how it works or where it connects.
+- Pull out or share any web address, key, token or other secret that is part of it, including the address the bookmark loads its updates from.
+- Build your own tool, script or copy that uses the service.
+- Send requests to the service any way other than the official bookmark.
+
+6. ABUSE
+YOU MAY NOT
+- Use scripts, bots or automation to send questions, or send them faster than a person normally would.
+- Try to get around limits, blocks, sign-outs, time-outs or any other control.
+- Try to break, overload, scan or attack the service, or look for ways around it.
+- Send content that is illegal, harmful or hateful, or use the service to harass or hurt anyone.
+- Try to get the AI to ignore its rules, or use it to make anything that breaks the law.
+- Mislead us to get a plan, a refund, a higher limit or access you aren't entitled to.
+
+7. WHAT WE COLLECT AND WHY
+WHAT WE STORE
+- Your username, your email address, your plan, account status and usage (number of requests and tokens, by day and month).
+- When you agreed to these terms.
+- The details of your sign-up request: your username, email, chosen plan and model, the payment method you chose, and whether you said you had paid.
+- When your paid month started, so we know when your payment is due.
+- When and from which IP addresses you signed in.
+- A short list of your recent answers' ids and sizes.
+- The chats you have in the Lens panel: your questions and the answers, up to 25 chats. They are saved on your account so they follow you from site to site. You can rename, pin and delete chats in the panel, and delete all of them at once, and they are deleted with your account. Pictures you attach to a question are sent to the AI for that answer only and are never saved in the chat. The people who run the service can technically reach the storage they are kept in, so do not put anything private in a chat.
+- Reports you send from the Lens panel: what you wrote, the technical details you agree to include (the app version, your browser, the name of the website you were on, your model), and, only if you choose, the last question and answer, up to 3 pictures you add, and a small drawn map of what you highlighted and where the answer appeared (a drawing made by Lens, not a copy of the page). They are kept until the Lens team deletes them, and only the Lens team can read them. Do not put passwords or anything private in a report. The Lens team can reply, and you will see the reply and the status of your report in the panel.
+- Your profile: the display name and colour you choose, and the small picture you upload (shrunk to a small square on your device first), are saved on your account. You can remove the picture at any time.
+- The settings you save in the bookmark, such as your background text and your rules for answers. Your browser also keeps your sign-in and a few settings on your device.
+- A record of the payments and refunds we record for your account.
+- If something goes wrong, a short error report may be recorded with your username so we can fix it.
+- The people who run the service can see your account details, usage and sign-in records, and can change your account, sign you out or block it.
+
+HOW WE USE IT
+- We use your IP address and usage patterns to check for the things in sections 4, 5 and 6, such as one account used from many places, unusually fast requests, or attempts to tamper with the service. This check is automatic and a person may review it.
+- Your highlighted text, any pictures you send and your typed questions are sent to an AI provider (OpenAI) to produce an answer, and their rules apply to that. Don't send passwords, personal data you wouldn't want shared, or anything private.
+- Apart from the chats you have in the panel (see above), we don't keep your questions long-term. We keep answers only briefly so a repeated request isn't answered or counted twice.
+- We don't sell your data. We may share it if the law requires it.
+
+HOW LONG WE KEEP IT
+- We keep your data, including IP addresses, for as long as your subscription is active.
+- When your subscription ends, we delete your account and its usage data within 30 days.
+- For accounts shut down for breaking these rules, we may keep the username, IP addresses and payment totals so we can keep them from returning.
+
+8. WHAT HAPPENS IF YOU BREAK THESE RULES
+- If we find or reasonably suspect a breach, we can sign you out, block you, time you out or permanently shut down your account, at any time, with or without warning.
+- A shut-down for breaking these rules gets no refund of any kind, including for time you already paid for.
+- We decide what counts as a breach. We may check usage and IP records to decide.
+- We may block your IP address or devices, and we may refuse to let you sign up again.
+- If your breach causes us a loss (for example an exposed key or abuse costs), we can hold you responsible for it where the law allows.
+
+9. PAYMENTS AND REFUNDS
+- Plans are paid in advance for one month and are not refundable once you have been given access, except where the law requires it.
+- You can pay with the ways we offer (for example PayPal or Cash App). The payment happens on that service's own website or app. We never see or store your card or bank details, and their rules and fees apply.
+- Your month lasts 30 days from the first time you use the AI after your account is turned on. To keep your access, pay again before it ends. We may send you a reminder by email, but we do not have to.
+- If a month passes without a new payment, we may change your account to unpaid. An unpaid account can only sign out, plus use any free trial tokens left.
+- If we end your account without a breach of these rules, or the service is down for a long time, we will add time and requests to your account or refund the unused part of the month, our choice.
+- You are responsible for the payment method you use and any fees on it.
+- If you don't pay, your access is blocked until you do. If you don't pay within one week, your account may be deleted.
+
+10. OUR RESPONSIBILITY, CHANGES AND CONTACT
+OUR RESPONSIBILITY
+- The service is provided "as is" with no promises about answers, uptime or fitness for any purpose.
+- To the fullest extent allowed by law, we aren't responsible for lost grades, lost work, or any other loss from using the service. Our total responsibility to you is never more than what you paid in the last month.
+
+CHANGES
+- We can change these terms. If you keep using the service after a change, you accept it. We will tell you about changes by message to the contact you gave, or when you sign in.
+- We may email you about your account, payments, renewals and updates to the service. We do not send advertising from other companies.
+
+CONTACT
+Questions or problems: lenssupportls@gmail.com
